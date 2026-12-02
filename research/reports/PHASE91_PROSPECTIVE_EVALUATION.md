@@ -1,5 +1,5 @@
 # Phase 91 — Prospective Frozen-Signal Evaluation
-Date: 2026-11-30
+Date: 2026-12-02
 
 ## Purpose
 Evaluate only frozen forward signals using predeclared endpoints. No October outcome is used to modify any signal.
